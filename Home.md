@@ -3,7 +3,7 @@
 The generic module allows to display all the elements of various types of items, in a tree structure.  
 The hierarchy of the tree is determined by the properties of type identifier and multi-identifier that, within one type of item, refer to another.
 
-## Six properties to define a Generic Module
+## Properties to define a Generic Module
 * configuration.module.genericModule.name  
 It is the name that the module will have for the user in RSM.
 
