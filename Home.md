@@ -11,7 +11,7 @@ RSM is also opensource with a MIT license. We are ralentlessly improving the sou
 RSM is built using the following technologies:
 
 ## [PHP](https://www.php.net) as processor
-PHP is easy to learn, and has a large community of users around. The way our PHPs were created also allows to scale by adding extra servers as processors. It is very easy to distribute the load between several PHP instances or servers using a load balancer.
+PHP is an opensource preprocessor, easy to learn, and has a large community of users around. The way our PHPs were created also allows to scale by adding extra servers to the system. RSM allows to distribute the load between several PHP instances or servers using a load balancer.
 
 ## [MariaDB](https://mariadb.org/) for data storage
 MariaDB is an open-source relational database management system (RDBMS) that has become a popular alternative to MySQL. Its history is closely tied to MySQL and the open-source community. MariaDB is a fork from mySQL, created after mySQL got adquired by Sun Microsystems and later by Oracle corporation. It scales very well and features things like encryption at rest, galera cluster and many storage options for different kinds of data.
