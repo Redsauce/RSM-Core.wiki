@@ -1,3 +1,4 @@
+# Introduction
 RSM is a foundation to build any other web application software on top.
 
 When a new project starts, there are many things that are always done. For example, a login system, a user ans permissions manager, an API, a databse schema with relationships, a search engine, etc... With RSM we already start with all these things already done, so we can concentrate on the projects' particularities, what makes it different of anything else.
