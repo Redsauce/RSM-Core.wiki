@@ -1,8 +1,8 @@
-### Description
+# Description
 The generic module allows to display all the elements of various types of items, in a tree structure.  
 The hierarchy of the tree is determined by the properties of type identifier and multi-identifier that, within one type of item, refer to another.
 
-### Configuration
+# Configuration
 In order to enable generic modules in RSM we must map the following system properties using the Relationships RSM module:
 
 **configuration.module.genericModule.name**  
