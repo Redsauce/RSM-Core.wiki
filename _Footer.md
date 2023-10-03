@@ -1,2 +1,2 @@
 RSM by [Redsauce Engineering Services](https://www.redsauce.net)  
-[Contact us](mailto:info@redsauce.net)
+[Contact us](mailto:info@redsauce.net) [https://www.linkedin.com/company/redsauce](LinkedIn) [https://twitter.com/redsauce_sqa](X) [YouTube](https://www.youtube.com/@redsauce-sqa)
